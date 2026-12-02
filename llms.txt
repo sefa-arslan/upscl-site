@@ -1,0 +1,17 @@
+# UPSCL
+
+> UPSCL, ODA’nın iPhone için geliştirdiği gizlilik odaklı bir video iyileştirme uygulamasıdır. Videoları cihaz üzerinde 720p veya 1080p hedefe büyütür; videolar yüklenmez ve hesap gerekmez. İlk tamamlanan işleme ücretsizdir; dışa aktarma ve sonraki işlemler UPSCL Pro aboneliği gerektirir. 2026-12-02 itibarıyla durum: yakında; herkese açık App Store sayfası henüz yok. Site dili: Türkçe.
+
+## Ana sayfalar
+
+- [Uygulama bilgileri (ai-info)](https://upscl.oda.so/ai-info.html): doğrulanmış bilgiler, yayın durumu, fiyat modeli, gizlilik özeti ve sınırlamalar
+- [Ana sayfa](https://upscl.oda.so/): UPSCL’in ne yaptığı ve nasıl çalıştığı
+- [Destek](https://upscl.oda.so/support.html): sık sorulan sorular ve iletişim (Türkçe ve İngilizce)
+- [Gizlilik Politikası](https://upscl.oda.so/privacy.html): uygulamanın kullandığı veriler ve sahip olduğun seçenekler
+- [Kullanım Koşulları](https://upscl.oda.so/terms.html): uygulamayı kullanma koşulları
+
+## Notlar
+
+- UPSCL henüz indirilemez.
+- AI detay modu şu an kullanılamıyor.
+- İletişim: upscl@oda.so
